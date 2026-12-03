@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SkyPathSDK",
-            url: "https://github.com/Yamasee/skypath-ios-sdk/releases/download/v4.0.1/SkyPathSDK.xcframework.zip",
-            checksum: "0ee2e60ed8b06f29ec9071ff13503af03bd2efe1dd1c4a51f126ad09baedc5ea"),
+            url: "https://github.com/Yamasee/skypath-ios-sdk/releases/download/v4.1.0/SkyPathSDK.xcframework.zip",
+            checksum: "1a59daa2024bf15c88496d0bbcf0d317ddb45b3e79a5a567353d82b776efda2f"),
         .target(
             name: "SkyPathSDKTarget",
             dependencies: [

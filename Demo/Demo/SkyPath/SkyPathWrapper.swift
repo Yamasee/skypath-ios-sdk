@@ -267,7 +267,6 @@ extension SkyPathWrapper {
                                delegate: SimulationLocationManagerDelegate) {
         
         SkyPath.shared.testing.enableSimulation(true)
-        SkyPath.shared.testing.enablePushSimulated(false)
         let altFtRange: ClosedRange<Double> = 36000...40000
         let altitudeFt: Double = 38000
         simulationManager.start(with: coordinates, altitudeFt: altitudeFt, delegate: delegate)
