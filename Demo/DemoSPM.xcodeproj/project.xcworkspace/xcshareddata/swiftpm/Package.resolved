@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Yamasee/skypath-ios-sdk",
       "state" : {
-        "revision" : "1a5c4d8d29cbe3a6a49fa0d5450c8867272c3e3a",
-        "version" : "4.0.1"
+        "revision" : "cbcdb67e22fdac2dc0684c5f840894e23801a228",
+        "version" : "4.1.0"
       }
     },
     {
